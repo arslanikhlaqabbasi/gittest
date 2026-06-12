@@ -1,1 +1,1 @@
-echo "asdd"
+echo "asdd asd";
