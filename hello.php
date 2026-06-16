@@ -1,2 +1,0 @@
-echo "asdd asd";
-arslan 
