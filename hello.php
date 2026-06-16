@@ -1,3 +1,5 @@
 echo "asdd asd svgsdfghsd";12
 moiz
 main
+total
+merge
