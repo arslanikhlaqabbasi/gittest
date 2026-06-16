@@ -1,3 +1,3 @@
-echo "asdd asd svgsdfghsd";1
+echo "asdd asd svgsdfghsd";12
 moiz
 main
