@@ -4,7 +4,7 @@ main
 total
 merge
 ali
-safa
+saf
 newcommit
 new commit
 new commit 2
