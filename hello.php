@@ -1,4 +1,4 @@
-echo "asdd asd svgsdfghsd";12
+echo "asdd asd svgsdfghsd";1
 moiz
 main
 total
