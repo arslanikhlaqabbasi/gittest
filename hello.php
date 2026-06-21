@@ -5,3 +5,5 @@ total
 merge
 ali
 safa
+newcommit
+new commit
